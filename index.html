@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The English Rose Café &amp; Tea Shop — Afternoon Tea near Buckingham Palace</title>
+<meta name="description" content="Charming, vintage-style family-run cafe near Buckingham Palace serving afternoon tea, breakfast and lunch. Warm scones, cream tea and homemade cakes at 4 Lower Grosvenor Place, London.">
+<script src="https://cdn.tailwindcss.com"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+<script>
+tailwind.config = {
+  theme: {
+    extend: {
+      colors: {
+        cream: '#fbf6ee',
+        parchment: '#f3e9d8',
+        rose: '#a34a5e',
+        rosedeep: '#7e3547',
+        roselight: '#e8c9cf',
+        sage: '#6b7a5e',
+        ink: '#33261f',
+        warm: '#fffdf8'
+      },
+      fontFamily: {
+        serif: ['"Playfair Display"', 'Georgia', 'serif'],
+        body: ['"EB Garamond"', 'Georgia', 'serif']
+      }
+    }
+  }
+}
+</script>
+<style>
+  html { scroll-behavior: smooth; }
+  body { background: #fbf6ee; }
+  .rose-rule { height: 1px; background: linear-gradient(90deg, transparent, #a34a5e, transparent); }
+</style>
+</head>
+<body class="font-body text-ink antialiased overflow-x-hidden text-lg">
+
+<!-- Nav -->
+<header class="bg-warm sticky top-0 z-50 shadow-sm border-b border-rose/15">
+  <div class="max-w-6xl mx-auto px-4 sm:px-6 flex items-center justify-between h-16">
+    <a href="#top" class="flex items-center gap-3 min-h-[44px]">
+      <img src="assets/logo.webp" alt="The English Rose logo" class="h-10 w-auto">
+      <span class="font-serif text-lg sm:text-2xl font-semibold text-rosedeep">The English Rose</span>
+    </a>
+    <nav class="hidden md:flex items-center gap-8 text-base font-medium">
+      <a href="#menu" class="hover:text-rose transition min-h-[44px] flex items-center">Menu</a>
+      <a href="#reviews" class="hover:text-rose transition min-h-[44px] flex items-center">Reviews</a>
+      <a href="#visit" class="hover:text-rose transition min-h-[44px] flex items-center">Visit Us</a>
+      <a href="tel:+442046186572" class="bg-rose hover:bg-rosedeep text-white px-5 py-2.5 rounded-full transition min-h-[44px] flex items-center">Call Us</a>
+    </nav>
+    <button id="menuBtn" class="md:hidden min-h-[44px] min-w-[44px] flex items-center justify-center" aria-label="Open menu" aria-expanded="false">
+      <svg class="w-7 h-7" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" d="M4 7h16M4 12h16M4 17h16"/></svg>
+    </button>
+  </div>
+  <nav id="mobileMenu" class="hidden md:hidden bg-warm border-t border-rose/15 px-4 pb-4 text-base font-medium">
+    <a href="#menu" class="block py-3 border-b border-rose/10 min-h-[44px] flex items-center">Menu</a>
+    <a href="#reviews" class="block py-3 border-b border-rose/10 min-h-[44px] flex items-center">Reviews</a>
+    <a href="#visit" class="block py-3 border-b border-rose/10 min-h-[44px] flex items-center">Visit Us</a>
+    <a href="tel:+442046186572" class="block py-3 text-rose min-h-[44px] flex items-center">Call +44 20 4618 6572</a>
+  </nav>
+</header>
+
+<!-- Hero -->
+<section id="top" class="max-w-6xl mx-auto px-4 sm:px-6 py-14 sm:py-20 text-center">
+  <img src="assets/logo.webp" alt="The English Rose logo" class="h-28 sm:h-36 w-auto mx-auto mb-6">
+  <p class="tracking-[0.25em] uppercase text-rose text-xs sm:text-sm font-semibold mb-4">Caf&eacute; &amp; Tea Shop · Near Buckingham Palace</p>
+  <h1 class="font-serif text-4xl sm:text-6xl leading-tight font-semibold max-w-3xl mx-auto text-rosedeep">Afternoon tea, warm scones &amp; a proper pot of tea.</h1>
+  <p class="mt-5 text-lg sm:text-xl text-ink/75 max-w-2xl mx-auto leading-relaxed">A charming, vintage-style family-run tea room, moments from Buckingham Palace. Traditional afternoon tea, breakfast and lunch — in a cosy room that feels like home.</p>
+  <div class="mt-8">
+    <a href="tel:+442046186572" class="inline-flex items-center justify-center bg-rose hover:bg-rosedeep text-white font-semibold px-8 py-3.5 rounded-full transition min-h-[48px] text-base">Call +44 20 4618 6572</a>
+  </div>
+  <div class="mt-6 flex items-center justify-center gap-2 text-base">
+    <span class="text-rose tracking-wider" aria-label="Rated 4.4 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9734;</span>
+    <span><strong>4.4</strong> · 2,321 Google reviews</span>
+  </div>
+  <p class="mt-4 text-base text-ink/70">TripAdvisor Traveller&rsquo;s Choice Award winner several years from 2015 to present day — TripAdvisor Hall of Fame</p>
+</section>
+
+<!-- Intro strip -->
+<section class="bg-parchment">
+  <div class="max-w-6xl mx-auto px-4 sm:px-6 py-10 grid sm:grid-cols-3 gap-6 text-center">
+    <div>
+      <p class="font-serif text-2xl text-rosedeep">Family-run &amp; cosy</p>
+      <p class="text-base text-ink/70 mt-1">A small, traditional English tea room — staff are friendly and welcoming, and the room is pretty inside.</p>
+    </div>
+    <div>
+      <p class="font-serif text-2xl text-rosedeep">Scones rated 10/10</p>
+      <p class="text-base text-ink/70 mt-1">Reviewers rate the scones 10/10 — including a vanilla scone special.</p>
+    </div>
+    <div>
+      <p class="font-serif text-2xl text-rosedeep">Book ahead</p>
+      <p class="text-base text-ink/70 mt-1">It&rsquo;s a small place and tables fill up very quickly — reserve ahead if there are more than 2 in your party.</p>
+    </div>
+  </div>
+</section>
+
+<!-- Menu -->
+<section id="menu" class="max-w-6xl mx-auto px-4 sm:px-6 py-16 sm:py-20">
+  <div class="text-center mb-10">
+    <p class="tracking-[0.25em] uppercase text-rose text-xs font-semibold mb-3">The Menu</p>
+    <h2 class="font-serif text-3xl sm:text-5xl font-semibold text-rosedeep">Afternoon tea, breakfast &amp; lunch</h2>
+    <div class="rose-rule w-24 mx-auto mt-6"></div>
+  </div>
+  <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+    <article class="bg-warm rounded-2xl p-6 shadow-sm border border-rose/10">
+      <h3 class="font-serif text-2xl font-semibold text-rosedeep">Traditional Afternoon Tea</h3>
+      <p class="text-base text-ink/70 mt-2 leading-relaxed">The classic favourites — sandwiches, warm scones, cakes, a proper pot of tea. Book ahead; tables fill fast.</p>
+    </article>
+    <article class="bg-warm rounded-2xl p-6 shadow-sm border border-rose/10">
+      <h3 class="font-serif text-2xl font-semibold text-rosedeep">Freshly Baked Scones</h3>
+      <p class="text-base text-ink/70 mt-2 leading-relaxed">Reviewers rate the scones 10/10 — including a vanilla scone special.</p>
+    </article>
+    <article class="bg-warm rounded-2xl p-6 shadow-sm border border-rose/10">
+      <h3 class="font-serif text-2xl font-semibold text-rosedeep">Cream Tea</h3>
+      <p class="text-base text-ink/70 mt-2 leading-relaxed">Scones with jam and cream, a proper cup of tea.</p>
+    </article>
+    <article class="bg-warm rounded-2xl p-6 shadow-sm border border-rose/10">
+      <h3 class="font-serif text-2xl font-semibold text-rosedeep">English Breakfast</h3>
+      <p class="text-base text-ink/70 mt-2 leading-relaxed">A hearty traditional breakfast in a cosy vintage cafe.</p>
+    </article>
+    <article class="bg-warm rounded-2xl p-6 shadow-sm border border-rose/10">
+      <h3 class="font-serif text-2xl font-semibold text-rosedeep">Beef Sandwich</h3>
+      <p class="text-base text-ink/70 mt-2 leading-relaxed">Called the star player by a Google reviewer.</p>
+    </article>
+    <article class="bg-warm rounded-2xl p-6 shadow-sm border border-rose/10">
+      <h3 class="font-serif text-2xl font-semibold text-rosedeep">Homemade Cakes</h3>
+      <p class="text-base text-ink/70 mt-2 leading-relaxed">Baked in house, served with tea or coffee.</p>
+    </article>
+  </div>
+  <p class="text-base text-ink/60 mt-8 text-center">To reserve a table, call <a href="tel:+442046186572" class="underline font-semibold">+44 20 4618 6572</a> — especially for afternoon tea and parties of more than 2.</p>
+</section>
+
+<!-- Reviews -->
+<section id="reviews" class="bg-rose text-white">
+  <div class="max-w-6xl mx-auto px-4 sm:px-6 py-16 sm:py-20">
+    <div class="text-center mb-10">
+      <p class="tracking-[0.25em] uppercase text-white/70 text-xs font-semibold mb-3">What Guests Say</p>
+      <h2 class="font-serif text-3xl sm:text-5xl font-semibold">4.4 from 2,321 Google reviews</h2>
+    </div>
+    <div class="grid md:grid-cols-3 gap-6">
+      <figure class="bg-white/10 rounded-2xl p-6 flex flex-col">
+        <span class="tracking-wider" aria-label="4 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9734;</span>
+        <blockquote class="font-serif text-xl leading-relaxed mt-3 flex-1">&ldquo;Scones were 10/10! We got their special, vanilla scone and it did not disappoint. The atmosphere felt down to earth, local, and the perfect place to enjoy English afternoon tea/cream tea. I have to say, the beef sandwich was the star player! It was so much better than expected, so I highly recommend.&rdquo;</blockquote>
+        <figcaption class="mt-4 text-base text-white/75">&mdash; Sissi Wang, Google review</figcaption>
+      </figure>
+      <figure class="bg-white/10 rounded-2xl p-6 flex flex-col">
+        <span class="tracking-wider" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+        <blockquote class="font-serif text-xl leading-relaxed mt-3 flex-1">&ldquo;Such a charming little tea room near Buckingham Palace. The English Rose has a lovely cosy, traditional English feel, and we really enjoyed the afternoon tea. The scones were warm and delicious, the sandwiches were lovely, and the staff were so friendly and welcoming.&rdquo;</blockquote>
+        <figcaption class="mt-4 text-base text-white/75">&mdash; Chloe Watson, Google review</figcaption>
+      </figure>
+      <figure class="bg-white/10 rounded-2xl p-6 flex flex-col">
+        <span class="tracking-wider" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+        <blockquote class="font-serif text-xl leading-relaxed mt-3 flex-1">&ldquo;Really wonderful little place! The food was delicious, so pretty inside, and since my husband&rsquo;s plate took a long time to arrive, they offered us drinks on the house. The scones are just delicious. If there are more than 2 in your party, try to reserve ahead since it&rsquo;s a small place and tables fill up very quickly!&rdquo;</blockquote>
+        <figcaption class="mt-4 text-base text-white/75">&mdash; Sonyth Huber, Google review</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<!-- Visit Us -->
+<section id="visit" class="max-w-6xl mx-auto px-4 sm:px-6 py-16 sm:py-20">
+  <div class="text-center mb-10">
+    <p class="tracking-[0.25em] uppercase text-rose text-xs font-semibold mb-3">Visit Us</p>
+    <h2 class="font-serif text-3xl sm:text-5xl font-semibold text-rosedeep">Moments from Buckingham Palace</h2>
+    <div class="rose-rule w-24 mx-auto mt-6"></div>
+  </div>
+  <div class="grid md:grid-cols-2 gap-10">
+    <div>
+      <address class="not-italic text-lg leading-relaxed">4 Lower Grosvenor Pl<br>London SW1W 0EJ, United Kingdom</address>
+      <p class="mt-4"><a href="tel:+442046186572" class="underline font-semibold">+44 20 4618 6572</a></p>
+      <p class="mt-4 text-base text-ink/70">Follow us: <a class="underline" href="https://www.instagram.com/theenglishrosecafe/" target="_blank" rel="noopener">Instagram @theenglishrosecafe</a> · <a class="underline" href="https://www.facebook.com/theenglishrosecafe/" target="_blank" rel="noopener">Facebook</a></p>
+      <a href="https://www.google.com/maps/place/The+English+Rose+Caf%C3%A9+%26+Tea+Shop/data=!4m7!3m6!1s0x4876052123652107:0x7903cbb3b0f1c52e!8m2!3d51.4980729!4d-0.1444755!16s%2Fg%2F1wk7qbc3!19sChIJByFlIyEFdkgRLsXxsLPLA3k" target="_blank" rel="noopener" class="inline-flex items-center justify-center mt-6 bg-rose hover:bg-rosedeep text-white font-semibold px-6 py-3 rounded-full transition min-h-[48px] text-base">Get Directions on Google Maps</a>
+    </div>
+    <div>
+      <h3 class="font-serif text-2xl font-semibold text-rosedeep mb-4">Opening hours</h3>
+      <table class="w-full text-left text-lg">
+        <tbody>
+          <tr class="border-b border-ink/10"><th scope="row" class="py-3 pr-4 font-semibold">Monday&ndash;Sunday</th><td class="py-3">8am&ndash;6pm</td></tr>
+        </tbody>
+      </table>
+      <p class="text-base text-ink/70 mt-4">Tables fill fast — call ahead to reserve, especially for afternoon tea.</p>
+    </div>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer class="bg-rosedeep text-cream/85">
+  <div class="max-w-6xl mx-auto px-4 sm:px-6 py-10 text-center sm:text-left">
+    <div class="flex flex-col sm:flex-row sm:items-start sm:justify-between gap-6">
+      <div>
+        <p class="font-serif text-2xl text-cream">The English Rose Caf&eacute; &amp; Tea Shop</p>
+        <address class="not-italic text-base mt-2 leading-relaxed">4 Lower Grosvenor Pl, London SW1W 0EJ<br><a href="tel:+442046186572" class="underline">+44 20 4618 6572</a></address>
+      </div>
+      <div class="text-base leading-relaxed">
+        <p class="text-cream font-semibold">Opening hours</p>
+        <p>Monday&ndash;Sunday: 8am&ndash;6pm</p>
+      </div>
+    </div>
+    <p class="text-sm text-cream/50 mt-8 pt-6 border-t border-white/10">Demo website crafted by Artify Studio</p>
+  </div>
+</footer>
+
+<script>
+  var btn = document.getElementById('menuBtn');
+  var menu = document.getElementById('mobileMenu');
+  btn.addEventListener('click', function () {
+    var open = menu.classList.toggle('hidden');
+    btn.setAttribute('aria-expanded', String(!open));
+  });
+  menu.querySelectorAll('a').forEach(function (a) {
+    a.addEventListener('click', function () { menu.classList.add('hidden'); btn.setAttribute('aria-expanded', 'false'); });
+  });
+</script>
+</body>
+</html>
